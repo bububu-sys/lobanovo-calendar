@@ -23,19 +23,26 @@
         "minNights": 2,
         "rate": 700000
       },
+      "2026-12-28": {
+        "discount": 0,
+        "extraGuestRate": 1000,
+        "finalRate": 8000,
+        "minNights": 1,
+        "rate": 8000
+      },
       "2026-12-29": {
         "discount": 0,
         "extraGuestRate": 1000,
-        "finalRate": 70000,
-        "minNights": 2,
-        "rate": 70000
+        "finalRate": 8000,
+        "minNights": 1,
+        "rate": 8000
       },
       "2026-12-30": {
         "discount": 0,
         "extraGuestRate": 1000,
-        "finalRate": 70000,
-        "minNights": 2,
-        "rate": 70000
+        "finalRate": 8000,
+        "minNights": 1,
+        "rate": 8000
       }
     },
     "petFee": 2000,
@@ -51,5 +58,5 @@
     "weekendNightRate": 11000
   },
   "status": "ok",
-  "updatedAt": "2026-12-16T21:53:20.105993100+00:00"
+  "updatedAt": "2026-12-16T21:54:10.042727800+00:00"
 }
