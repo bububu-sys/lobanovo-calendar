@@ -1,5 +1,26 @@
 {
   "busy": [],
+  "pricing": {
+    "baseGuests": 2,
+    "baseNightRate": 7000,
+    "cleaningFee": 0,
+    "extraGuestRate": 1000,
+    "longStayDiscounts": [],
+    "maxGuests": 6,
+    "minNights": 1,
+    "overrides": {},
+    "petFee": 2000,
+    "weekdayRates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "weekendNightRate": 11000
+  },
   "status": "ok",
-  "updatedAt": "2026-12-16T21:44:36.457633800+00:00"
+  "updatedAt": "2026-12-16T21:51:00.160859100+00:00"
 }

@@ -1,5 +1,55 @@
 {
   "busy": [],
+  "pricing": {
+    "baseGuests": 2,
+    "baseNightRate": 7000,
+    "cleaningFee": 0,
+    "extraGuestRate": 1000,
+    "longStayDiscounts": [],
+    "maxGuests": 6,
+    "minNights": 1,
+    "overrides": {
+      "2026-12-22": {
+        "discount": 0,
+        "extraGuestRate": 1000,
+        "finalRate": 700000,
+        "minNights": 2,
+        "rate": 700000
+      },
+      "2026-12-23": {
+        "discount": 0,
+        "extraGuestRate": 1000,
+        "finalRate": 700000,
+        "minNights": 2,
+        "rate": 700000
+      },
+      "2026-12-29": {
+        "discount": 0,
+        "extraGuestRate": 1000,
+        "finalRate": 70000,
+        "minNights": 2,
+        "rate": 70000
+      },
+      "2026-12-30": {
+        "discount": 0,
+        "extraGuestRate": 1000,
+        "finalRate": 70000,
+        "minNights": 2,
+        "rate": 70000
+      }
+    },
+    "petFee": 2000,
+    "weekdayRates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "weekendNightRate": 11000
+  },
   "status": "ok",
-  "updatedAt": "2026-12-16T21:44:36.456636900+00:00"
+  "updatedAt": "2026-12-16T21:51:00.159911600+00:00"
 }
